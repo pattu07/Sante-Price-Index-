@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher
+string app_name
+string language_english
+string language_kannada
+style Theme.SantePriceIndex
+xml backup_rules
+xml data_extraction_rules
+xml file_paths
